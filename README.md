@@ -12,7 +12,7 @@
 
 ---
 
-#### ⚔️ Главный пет-проект: QA Arena (`v1.3.0`)
+#### ⚔️ Главный пет-проект: [QA Arena (v1.3.0)](https://github.com/Desfegold/qa-arena)
 Интерактивный тестовый стенд в стиле RPG для отработки полного цикла тестирования связки **Frontend → Backend API → PostgreSQL → Redis**:
 * **Стек стенда:** Python (FastAPI), PostgreSQL, Redis, Nginx, Docker Compose.
 * **Что реализовано и протестировано:**
